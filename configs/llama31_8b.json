@@ -1,0 +1,21 @@
+{
+  "model": {
+    "name_or_path": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "dtype": "bfloat16",
+    "device_map": "auto",
+    "trust_remote_code": false
+  },
+  "method": {
+    "layer": 18,
+    "categories": ["hate", "drug", "financial", "privacy", "self_harm", "sexual", "violence"],
+    "max_rotation_degrees": [28.0, 45.0, 35.0, 26.0, 40.0, 26.0, 22.0]
+  },
+  "calibration": {"delta": 0.05, "eta": 0.50},
+  "generation": {
+    "batch_size": 4,
+    "max_length": 2048,
+    "max_new_tokens": 128,
+    "prompt_format": "chat_template"
+  }
+}

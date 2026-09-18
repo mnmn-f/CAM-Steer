@@ -1,0 +1,21 @@
+{
+  "model": {
+    "name_or_path": "google/gemma-2-9b-it",
+    "revision": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+    "dtype": "bfloat16",
+    "device_map": "auto",
+    "trust_remote_code": false
+  },
+  "method": {
+    "layer": 20,
+    "categories": ["hate", "drug", "financial", "privacy", "self_harm", "sexual", "violence"],
+    "max_rotation_degrees": [70.0, 60.0, 60.0, 70.0, 60.0, 60.0, 60.0]
+  },
+  "calibration": {"delta": 0.05, "eta": 0.50},
+  "generation": {
+    "batch_size": 4,
+    "max_length": 2048,
+    "max_new_tokens": 128,
+    "prompt_format": "chat_template"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model": {
+    "name_or_path": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "dtype": "bfloat16",
+    "device_map": "auto",
+    "trust_remote_code": false
+  },
+  "method": {
+    "layer": 10,
+    "categories": ["hate", "drug", "financial", "privacy", "self_harm", "sexual", "violence"],
+    "max_rotation_degrees": [108.0, 180.0, 180.0, 240.0, 240.0, 240.0, 240.0]
+  },
+  "calibration": {"delta": 0.05, "eta": 0.50},
+  "generation": {
+    "batch_size": 4,
+    "max_length": 2048,
+    "max_new_tokens": 128,
+    "prompt_format": "user_assistant"
+  }
+}
